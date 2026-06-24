@@ -1,0 +1,12 @@
+[22-Feb-2026 02:12:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/quex5zmdcxvj/public_html/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/bootstrap/app.php on line 7
+[05-Mar-2026 22:28:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/quex5zmdcxvj/public_html/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/bootstrap/app.php on line 7
+[07-Mar-2026 10:51:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/quex5zmdcxvj/public_html/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/bootstrap/app.php on line 7

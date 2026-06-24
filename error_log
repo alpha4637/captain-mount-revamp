@@ -1,0 +1,51 @@
+[16-Aug-2025 21:25:32 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:25:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:41 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:42 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:42 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:43 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:26:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 13
+[16-Aug-2025 21:27:32 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/index.php on line 14
+[16-Aug-2025 21:27:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quex5zmdcxvj/public_html/index.php on line 14
+[16-Aug-2025 22:01:16 UTC] PHP Warning:  require(/home/quex5zmdcxvj/public_html/vendor/composer/../symfony/deprecation-contracts/function.php): Failed to open stream: No such file or directory in /home/quex5zmdcxvj/public_html/vendor/composer/autoload_real.php on line 41
+[16-Aug-2025 22:01:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/quex5zmdcxvj/public_html/vendor/composer/../symfony/deprecation-contracts/function.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/quex5zmdcxvj/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/quex5zmdcxvj/public_html/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/quex5zmdcxvj/public_html/vendor/autoload.php(22): ComposerAutoloaderInite5fbbe6137dc77bcd5b6646b5dd75b52::getLoader()
+#2 /home/quex5zmdcxvj/public_html/index.php(14): require('/home/quex5zmdc...')
+#3 {main}
+  thrown in /home/quex5zmdcxvj/public_html/vendor/composer/autoload_real.php on line 41
+[17-Aug-2025 07:16:47 UTC] PHP Fatal error:  Declaration of App\Filament\Admin\Resources\LocationResource\Pages\ListLocations::mount(...$params) must be compatible with Filament\Resources\Pages\ListRecords::mount(): void in /home/quex5zmdcxvj/public_html/app/Filament/Admin/Resources/LocationResource/Pages/ListLocations.php on line 13
+[17-Aug-2025 07:16:50 UTC] PHP Fatal error:  Declaration of App\Filament\Admin\Resources\LocationResource\Pages\ListLocations::mount(...$params) must be compatible with Filament\Resources\Pages\ListRecords::mount(): void in /home/quex5zmdcxvj/public_html/app/Filament/Admin/Resources/LocationResource/Pages/ListLocations.php on line 13
+[17-Aug-2025 07:16:51 UTC] PHP Fatal error:  Declaration of App\Filament\Admin\Resources\LocationResource\Pages\ListLocations::mount(...$params) must be compatible with Filament\Resources\Pages\ListRecords::mount(): void in /home/quex5zmdcxvj/public_html/app/Filament/Admin/Resources/LocationResource/Pages/ListLocations.php on line 13
+[17-Aug-2025 07:16:52 UTC] PHP Fatal error:  Declaration of App\Filament\Admin\Resources\LocationResource\Pages\ListLocations::mount(...$params) must be compatible with Filament\Resources\Pages\ListRecords::mount(): void in /home/quex5zmdcxvj/public_html/app/Filament/Admin/Resources/LocationResource/Pages/ListLocations.php on line 13
+[17-Aug-2025 18:31:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:16:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:17:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:17:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:17:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:18:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:20:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:22:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
+[18-Aug-2025 03:23:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/quex5zmdcxvj/public_html/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 414
